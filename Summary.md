@@ -5,6 +5,7 @@
 ##WHAT
 The overall goal of this project is to explore performance differences between database setups and why they occur. For example, we wish to explore the performance differences between MariaDB and MongoDB, indexed and unindexed data, different storage engines, and possibly different data storage hardware (SSD vs HDD).
 
+One particular performance aspect we will be focusing on is speed. We'd like to find out the tradeoffs that exist between different database technologies. For example, certain types of indexing may improve lookup speeds while causing inserts to be slower.
 
 ##WHO
 
