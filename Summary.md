@@ -47,5 +47,4 @@ One particular performance aspect we will be focusing on is speed. We'd like to 
 ###Wrap up
 * Organize results
 * Draw conclusions and perform follow up research
-* Create presentation
 
