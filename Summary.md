@@ -19,6 +19,5 @@ One particular performance aspect we will be focusing on is speed. We'd like to 
     * Setup configuration file
     * Make sure default port is not opened
     * Figure how to point data storage to both the SSD and the HDD
-* Setup configuration file for MariaDB
 
 
