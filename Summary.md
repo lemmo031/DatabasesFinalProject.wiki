@@ -22,11 +22,9 @@ One particular performance aspect we will be focusing on is speed. We'd like to 
 * Install and Configure MariaDB  [8 pts]
     * Setup configuration files
     * Make sure default port is not opened
-    * Figure how to point data storage to both the SSD and the HDD
 * Install and Configure MongoDB  [8 pts]
     * Setup configuration files
     * Make sure default port is not opened
-    * Figure how to point data storage to both the SSD and the HDD
     
 ###Doing the Testing: 60 points 
 * Create data   [15 pts] *Mostly Lemmon*
