@@ -17,15 +17,13 @@ One particular performance aspect we will be focusing on is speed. We'd like to 
   * few records vs many records
   * ordered vs unordered
   
-###Project Setup: 40 points
-* Install a new SSD  [2 pts]
-* Install linux on SSD  [8 pts]
-  * Sort out master boot record
-* Install and Configure MariaDB  [15 pts]
+###Project Setup: 20 points
+* Install linux on HDD  [4 pts]
+* Install and Configure MariaDB  [8 pts]
     * Setup configuration files
     * Make sure default port is not opened
     * Figure how to point data storage to both the SSD and the HDD
-* Install and Configure MongoDB  [15 pts]
+* Install and Configure MongoDB  [8 pts]
     * Setup configuration files
     * Make sure default port is not opened
     * Figure how to point data storage to both the SSD and the HDD
